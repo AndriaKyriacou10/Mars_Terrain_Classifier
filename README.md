@@ -22,8 +22,8 @@ Mean IoU and per-class IoU on the two expert-labelled test splits. All runs are 
 | Model | mIoU | soil | bedrock | sand | big rock |
 |---|---|---|---|---|---|
 | All-soil baseline | 0.13 | 0.51 | 0.00 | 0.00 | 0.00 |
-| Run 1: resized to 512 | ? | ? | ? | 0.963 | ? |
-| Run 2: random 512 crops | 0.79 | ? | ? | 0.975 | ? |
+| Run 1: resized to 512 | 0.828 | 0.982 | ?0.947 | 0.963 | 0.380 |
+| Run 2: random 512 crops | 0.79 | 0.985 | 0.944 | 0.975 | 0.267 |
  
 **`test_min1`**: pixels labelled by at least 1 expert (more pixels, including boundaries and harder regions)
  
