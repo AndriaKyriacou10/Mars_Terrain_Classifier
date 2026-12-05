@@ -2,7 +2,7 @@
 Pixel-level terrain classification of Mars rover images into **soil, bedrock, sand and big rock**: the information a rover needs to plan a safe drive. Built on NASA JPL's AI4Mars dataset (Curiosity Navcam images) with DeepLabV3+.
 
 ## Demo
-![Gradio Demo](assets/app_demo.mp4)
+![Gradio Demo](assets/app_demo.gif)
 
 A Gradio app: upload a Navcam image and get the predicted terrain drawn on top.
 
