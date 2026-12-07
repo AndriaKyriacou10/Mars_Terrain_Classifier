@@ -1,4 +1,4 @@
-# Mars Terrain Segmentation
+# Mars Terrain Classifier
 Pixel-level terrain classification of Mars rover images into **soil, bedrock, sand and big rock**: the information a rover needs to plan a safe drive. Built on NASA JPL's AI4Mars dataset (Curiosity Navcam images) with DeepLabV3+.
 
 ## Demo
